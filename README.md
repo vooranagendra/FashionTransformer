@@ -39,5 +39,3 @@ Built as part of **CS776 (Prof. Priyanka Bagade, Jan–Apr 2025)**.
 - **Other Tools**: NumPy, Pandas, Scikit-learn, Matplotlib  
 
 ---
-
-## 📂 Project Structure
