@@ -35,7 +35,6 @@ Built as part of **CS776 (Prof. Priyanka Bagade, Jan–Apr 2025)**.
 ## 🛠️ Tech Stack
 - **Machine Learning**: PyTorch, FashionCLIP, Transformers, SMOTE  
 - **Backend**: Flask (Python)  
-- **Frontend**: React.js, Tailwind CSS  
-- **Other Tools**: NumPy, Pandas, Scikit-learn, Matplotlib  
+- **Frontend**: React.js
 
 ---
